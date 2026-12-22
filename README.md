@@ -1,6 +1,9 @@
 CPS 463 – Power Covert Channel Central Michigan University 
+
 Author: Zackary Lord 
+
 System: Apple M1 MacBook Pro 8GB RAM
+
 Tool: macOS powermetrics
 
 # Project Overview
@@ -99,4 +102,6 @@ These are the raw measurement files used for the project:
 	•	exp2_1s_trace_4.txt
 	•	exp1_5s_trace.txt
 	•	exp3_noise_trace.txt
+# PDF Report
+Download it, there seemed to be an issue with github where you cannot preview the PDF file inside of the application. 
 
