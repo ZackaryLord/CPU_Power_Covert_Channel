@@ -71,7 +71,7 @@ I also did extra attempts at 1 second per bit. Each attempt had its own trace fi
 For this run, I went back to 3 seconds per bit and played four 4K YouTube videos at the same time.
 
 	•	sender.py: bit_time = 3
-	•	reciever.py: watts = get_watts("exp3_noise_trace.txt") spb = 3
+	•	receiver.py: watts = get_watts("exp3_noise_trace.txt") spb = 3
 
 Decoding and Figures
 After each run, I used:
